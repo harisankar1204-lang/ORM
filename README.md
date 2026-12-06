@@ -75,8 +75,8 @@ def order_detail(request, pk):
 
 # OUTPUT
 ![alt text](<Screenshot 2026-12-06 173412.png>)
+![alt text](<Screenshot 2026-12-06 173357.png>)
 
-![alt text](<Screenshot 2026-12-06 173412.png>)
 
 
 
