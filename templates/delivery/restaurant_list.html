@@ -1,0 +1,11 @@
+{% extends 'delivery/base.html' %}
+{% block content %}
+<h2>Restaurants</h2>
+<form method="get"><input name="q" value="{{ q }}" placeholder="Search name or cuisine"><button>Search</button></form>
+{% for r in restaurants %}
+<div class="card">
+  <h3><a href="{% url 'restaurant_detail' r.pk %}">{{ r.name }}</a> ⭐ {{ r.rating }}</h3>
+  <p>{{ r.cuisine }} · {{ r.address }}</p>
+</div>
+{% empty %}<p>No restaurants found.</p>{% endfor %}
+{% endblock %}

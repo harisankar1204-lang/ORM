@@ -1,0 +1,10 @@
+{% extends 'delivery/base.html' %}
+{% block content %}
+<h2>All Orders</h2>
+<table><tr><th>#</th><th>Customer</th><th>Restaurant</th><th>Status</th><th>Total</th></tr>
+{% for o in orders %}
+<tr><td><a href="{% url 'order_detail' o.pk %}">{{ o.id }}</a></td><td>{{ o.customer.name }}</td>
+<td>{{ o.restaurant.name }}</td><td>{{ o.get_status_display }}</td><td>₹{{ o.total }}</td></tr>
+{% empty %}<tr><td colspan="5">No orders yet.</td></tr>{% endfor %}
+</table>
+{% endblock %}
